@@ -63,6 +63,7 @@
 - [AARP — Technology for 50+](https://www.aarp.org/home-family/personal-technology/) - AARP's technology guides, tutorials, and product reviews for older adults.
 - [OATS — Older Adults Technology Services](https://oats.org/) - Nonprofit that runs Senior Planet and other digital literacy programs.
 - [GetSetUp](https://www.getsetup.io/) - Live online classes for older adults taught by peers.
+- [SeniorTechClasses](https://chumzygood.github.io/senior-tech-classes/) - Directory of free or low-cost online and in-person computer, smartphone, email, and online-safety classes for older adults, with links to official provider pages.
 
 ## Voice Dictation & Accessibility
 
